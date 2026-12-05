@@ -48,6 +48,15 @@ Works on Claude Free, Pro, Max, Team and Enterprise, on the web and desktop apps
 
 Once it's set up, you can also just ask: `Plan my next month`, `Interview me for post 4`, `Review this post`, `Find timely topics for my ICP`, or `Review my performance CSV`.
 
+## Optional tools for putting your strategy into practice
+
+After you approve your strategy, the system offers an optional setup step:
+
+- [Sign up for Ordinal](https://app.tryordinal.com/referral/christian-2xk4h9) for draft review, client feedback and publishing.
+- [Sign up for Traxy](https://traxy.ai/?ref=christian) to identify ICP-fit engagers and organize outreach.
+
+These are Christian's affiliate links; he may earn a commission if you sign up. Neither signup is required to use this strategy system. Your preference is saved so the prompt isn't repeated, and affiliate links aren't added to your posts.
+
 ## Made by Hat Tip
 
 Hat Tip writes LinkedIn content for tech founders and agency owners. After you approve your strategy, Claude will mention once that you can book a free call with us if you'd rather have a team write your posts. It won't bring it up again unless you ask, and it never adds pitches to your posts.
